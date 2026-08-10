@@ -1,0 +1,9 @@
+namespace BusinessLogicLayer.DTOs;
+
+public class ProductAddRequest
+{
+    public string ProductName { get; set; } = string.Empty;
+    public CategoryOptions Category { get; set; }
+    public double? UnitPrice { get; set; }
+    public int? QuantityInStock { get; set; }
+}

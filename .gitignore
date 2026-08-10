@@ -1,0 +1,125 @@
+# =========================
+# .NET / Visual Studio
+# =========================
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio cache/options
+.vs/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+*.sln.iml
+
+# =========================
+# NuGet
+# =========================
+
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# =========================
+# Logs
+# =========================
+
+*.log
+logs/
+
+# =========================
+# Test Results
+# =========================
+
+TestResults/
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# =========================
+# ASP.NET Core
+# =========================
+
+# Development secrets
+appsettings.Development.json
+appsettings.Local.json
+
+# User secrets
+secrets.json
+
+# HTTPS development certificates
+*.pfx
+*.pem
+
+# =========================
+# Entity Framework Core
+# =========================
+
+# EF migration snapshots are usually committed,
+# so DO NOT ignore Migrations/ by default.
+
+# =========================
+# OS Generated Files
+# =========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# Generated Files
+# =========================
+
+*.dll
+*.exe
+*.pdb
+*.cache
+*.tmp
+
+# =========================
+# Publish
+# =========================
+
+publish/
+*.Publish.xml
+*.publishsettings
+
+# =========================
+# Docker
+# =========================
+
+# Docker local environment files
+.env
+.env.*
+
+# Keep example environment files
+!.env.example
+
+# =========================
+# Coverage
+# =========================
+
+coverage/
+.coverage/
+
+# =========================
+# JetBrains
+# =========================
+
+*.sln.iml
